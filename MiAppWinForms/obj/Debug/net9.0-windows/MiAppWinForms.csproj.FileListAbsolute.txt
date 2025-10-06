@@ -1,0 +1,15 @@
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.AssemblyInfoInputs.cache
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.AssemblyInfo.cs
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.csproj.CoreCompileInputs.cache
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.sourcelink.json
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.exe
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.deps.json
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.runtimeconfig.json
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.dll
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.pdb
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.dll
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\refint\MiAppWinForms.dll
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.pdb
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.genruntimeconfig.cache
+C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\ref\MiAppWinForms.dll
