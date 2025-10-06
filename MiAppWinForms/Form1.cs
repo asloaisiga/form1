@@ -10,11 +10,21 @@ namespace EjemploFormulario
             InitializeComponent();
         }
 
+        // Evento del botón
         private void btnMostrar_Click(object sender, EventArgs e)
         {
-            string nombre = txtNombre.Text;
-            string color = comboColores.SelectedItem?.ToString() ?? "ninguno";
-            MessageBox.Show($"Hola {nombre}, tu color favorito es {color}.");
+            var nombre = txtNombre.Text?.Trim();
+            if (string.IsNullOrWhiteSpace(nombre))
+            {
+                MessageBox.Show("Por favor, escribe tu nombre 🙏", "Falta el nombre",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                txtNombre.Focus();
+                return;
+            }
+
+            var color = comboColores.SelectedItem?.ToString() ?? "sin seleccionar";
+            MessageBox.Show($"¡Hola {nombre}! Tu color favorito es {color}.",
+                "Saludos", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }
 }

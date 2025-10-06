@@ -13,3 +13,18 @@ C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_wo
 C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.pdb
 C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.genruntimeconfig.cache
 C:\Users\adolf\OneDrive\Documentos\Programación_Estructurada\Prácticas\test_workspace\MiAppWinForms\obj\Debug\net9.0-windows\ref\MiAppWinForms.dll
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.exe
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.deps.json
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.runtimeconfig.json
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.dll
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\bin\Debug\net9.0-windows\MiAppWinForms.pdb
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.sourcelink.json
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.dll
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\refint\MiAppWinForms.dll
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.pdb
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\MiAppWinForms.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Documents\II SEMESTRE\PROGRAMACION ESTRUCTURADA\forms\pruebaDeFormulario\MiAppWinForms\obj\Debug\net9.0-windows\ref\MiAppWinForms.dll
